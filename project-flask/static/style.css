@@ -1,44 +1,182 @@
-/* TODO: make it yours: change the colours, fonts and sizes */
-
 body {
-  font-family: system-ui, sans-serif;
-  background: #f2f4f8;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #eef2f9;
+  color: #1e293b;
   margin: 0;
 }
 
 nav {
   display: flex;
-  gap: 20px;
+  gap: 24px;
   align-items: center;
-  background: #1f2a44;
+  background: linear-gradient(90deg, #1e293b, #2563eb);
   color: white;
-  padding: 14px 24px;
+  padding: 16px 28px;
 }
 
-nav a { color: #b9c7ff; text-decoration: none; }
-nav a:hover { color: white; }
+nav a {
+  color: #dbeafe;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: white;
+}
 
 .card {
-  max-width: 640px;
-  margin: 32px auto;
+  max-width: 720px;
+  margin: 28px auto;
   background: white;
   padding: 28px;
-  border-radius: 12px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
 }
 
-input, select, textarea, button {
-  font-size: 16px;
+.subtitle {
+  color: #64748b;
+  margin-top: -6px;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.stat-box {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.stat-box.lost {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.stat-box.found {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.post-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.post-form button {
+  grid-column: span 2;
+}
+
+input,
+select,
+button {
+  font-size: 15px;
   padding: 10px 14px;
   border-radius: 8px;
-  border: 1px solid #c9ced6;
+  border: 1px solid #cbd5e1;
 }
 
 button {
-  background: #2f6fed;
+  background: #2563eb;
   color: white;
   border: none;
+  font-weight: 600;
   cursor: pointer;
 }
 
-button:hover { background: #2458c4; }
+button:hover {
+  background: #1d4ed8;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 8px;
+}
+
+.pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #334155;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pill.active {
+  background: #2563eb;
+  color: white;
+}
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+  background: #f8fafc;
+}
+
+.post.claimed {
+  opacity: 0.65;
+}
+
+.post-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.post-top h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.badge.lost {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge.found {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge.done {
+  background: #cbd5e1;
+  color: #334155;
+}
+
+.meta {
+  color: #475569;
+  font-size: 14px;
+  margin: 8px 0 12px;
+}
+
+.btn-small {
+  background: #475569;
+  font-size: 13px;
+  padding: 6px 12px;
+}
+
+.btn-small:hover {
+  background: #334155;
+}

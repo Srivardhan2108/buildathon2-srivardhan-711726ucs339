@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 
-{% block title %}About{% endblock %}
+{% block title %}About · Campus Lost & Found{% endblock %}
 
 {% block content %}
-  <h1>About</h1>
-  <!-- TODO: write about your project and yourself -->
-  <p>This website was made by <strong>Your Name</strong> at Buildathon 2.</p>
-  <p><a href="{{ url_for('home') }}">← Back home</a></p>
+<h1>About Campus Lost &amp; Found</h1>
+<p>This website was built by <strong>Srivardhan (711726ucs339)</strong> for <strong>Buildathon 2</strong> using Flask,
+  Jinja2 templates, and custom CSS.</p>
+<p>Students can post lost or found items, filter the board by category, and mark items as claimed once returned.</p>
+<p><a href="{{ url_for('home') }}">← Back to the Board</a></p>
 {% endblock %}
