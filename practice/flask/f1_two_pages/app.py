@@ -14,7 +14,31 @@ from flask import Flask
 app = Flask(__name__)
 
 
-# Type the two routes (home and about) from the guide here.
+@app.route("/")
+def home():
+    return """
+    <h1>🏠 Welcome to Srivardhan's Site</h1>
+    <p>This is my home page for Buildathon 2 Exercise F1.</p>
+    <p><a href="/about">About Me</a> · <a href="/contact">Contact</a></p>
+    """
+
+
+@app.route("/about")
+def about():
+    return """
+    <h1>👤 About Me</h1>
+    <p>Hi! I'm Srivardhan, building web apps with Flask at Buildathon 2.</p>
+    <p><a href="/">Back to Home</a> · <a href="/contact">Contact</a></p>
+    """
+
+
+@app.route("/contact")
+def contact():
+    return """
+    <h1>📬 Contact</h1>
+    <p>Find my projects on GitHub: Srivardhan2108</p>
+    <p><a href="/">Back to Home</a> · <a href="/about">About Me</a></p>
+    """
 
 
 if __name__ == "__main__":
