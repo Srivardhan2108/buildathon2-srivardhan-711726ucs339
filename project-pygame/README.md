@@ -1,19 +1,19 @@
-# 🎮 Game Name
+# 🚀 Star Blaster
 
-> **One sentence:** what's the goal of the game?
+> An arcade space shooter where you pilot a ship, blast falling asteroids, collect bonus stars, and chase your high score.
 
-**Tool:** Pygame · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+**Tool:** Pygame · **Made by:** Srivardhan (711726ucs339) · **Event:** Buildathon 2
 
 ## 🕹️ How to play
 | Key | Action |
 |---|---|
-| ← → ↑ ↓ | Move |
-| SPACE | Start / restart |
+| ← → ↑ ↓ or W A S D | Move spaceship |
+| SPACE | Shoot laser / Start or restart |
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+- 4-direction spaceship movement with smooth laser shooting and explosion particles
+- Scaling asteroid waves (+10 pts) and bonus gold stars (+25 pts)
+- 3 lives with temporary invincibility after a hit, plus persistent high score saved in `highscore.txt`
 
 ## ▶️ How to run
 ```powershell
@@ -22,13 +22,7 @@ pip install -r requirements.txt
 
 # Start the game (a window opens)
 python game.py
-```
+🧠 What I learned
+Managing game states (start, playing, game_over) cleanly in a 60 FPS Pygame loop
 
-## 📸 Screenshot
-![screenshot](screenshot.png)
-
-## 🧠 What I learned
-- ...
-
-## 🔮 What I'd add next
-- ...
+Tracking multiple moving objects (bullets, asteroids, particles) with lists of pygame.Rect and colliderect
